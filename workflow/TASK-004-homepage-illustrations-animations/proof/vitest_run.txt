@@ -1,0 +1,28 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90mD:/Project/qurrotul-uyun[39m
+
+ [32m✓[39m src/lib/__tests__/rate-limiter.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 226[2mms[22m[39m
+ [32m✓[39m src/lib/__tests__/cycle-engine.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 110[2mms[22m[39m
+ [32m✓[39m src/lib/__tests__/calendar-engine.test.ts [2m([22m[2m25 tests[22m[2m)[22m[32m 300[2mms[22m[39m
+ [32m✓[39m src/lib/__tests__/cycle-qa-security.test.tsx [2m([22m[2m12 tests[22m[2m)[22m[32m 124[2mms[22m[39m
+ [32m✓[39m src/lib/__tests__/proxy-security.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 28[2mms[22m[39m
+ [32m✓[39m src/app/_components/__tests__/islamic-ornaments.test.tsx [2m([22m[2m15 tests[22m[2m)[22m[32m 93[2mms[22m[39m
+ [32m✓[39m cli/index.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 29[2mms[22m[39m
+ [32m✓[39m src/app/_components/__tests__/theme-switcher.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[32m 71[2mms[22m[39m
+ [32m✓[39m src/lib/__tests__/proxy.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 44[2mms[22m[39m
+ [32m✓[39m src/app/panduan-waktu/__tests__/calendar-waktu.test.tsx [2m([22m[2m14 tests[22m[2m)[22m[32m 264[2mms[22m[39m
+ [32m✓[39m src/app/siklus-haid/__tests__/siklus-haid.test.tsx [2m([22m[2m9 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m src/__tests__/task-004-homepage-illustrations-qa.test.tsx [2m([22m[2m18 tests[22m[2m)[22m[33m 326[2mms[22m[39m
+ [32m✓[39m cli/commands/hello.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/__tests__/task-003-qa-verification.test.tsx [2m([22m[2m18 tests[22m[2m)[22m[32m 93[2mms[22m[39m
+ [32m✓[39m src/app/_components/__tests__/header.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[32m 135[2mms[22m[39m
+[90mstderr[2m | src/__tests__/e2e-app-flow.test.tsx[2m > [22m[2mEnd-to-End (E2E) Application Flow Suite[2m > [22m[2m5. Cryptographic Security & Obfuscator Round-Trip[2m > [22m[2msafely rejects tampered encrypted payloads
+[22m[39m[Decryption Error (Possibly Tampered or Invalid Key)]: Unsupported state or unable to authenticate data
+
+ [32m✓[39m src/__tests__/e2e-app-flow.test.tsx [2m([22m[2m25 tests[22m[2m)[22m[33m 377[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m16 passed[39m[22m[90m (16)[39m
+[2m      Tests [22m [1m[32m188 passed[39m[22m[90m (188)[39m
+[2m   Start at [22m 20:15:54
+[2m   Duration [22m 2.30s[2m (import 44%, tests 27%, transform 24%, worker 5%)[22m
+

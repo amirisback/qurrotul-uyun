@@ -112,7 +112,7 @@ export function ThemeSwitcher({
       <div
         role="status"
         aria-label="Memuat preferensi tema..."
-        className={`inline-flex items-center gap-0.5 p-1 bg-muted/70 dark:bg-muted/40 rounded-full border border-border/80 shadow-xs h-[34px] w-[138px] sm:w-[190px] animate-pulse ${className}`}
+        className={`inline-flex items-center gap-0.5 p-[3px] bg-muted/65 dark:bg-muted/40 rounded-full border border-border/80 dark:border-white/[0.08] shadow-2xs h-[34px] w-[96px] animate-pulse ${className}`}
       />
     );
   }
@@ -183,7 +183,7 @@ export function ThemeSwitcher({
     <div
       role="radiogroup"
       aria-label="Pilih tema tampilan"
-      className={`inline-flex items-center gap-0.5 p-1 bg-muted/70 dark:bg-muted/40 rounded-full border border-border/80 shadow-xs ${className}`}
+      className={`inline-flex h-[34px] items-center gap-0.5 rounded-full border border-border/80 dark:border-white/[0.08] bg-muted/65 dark:bg-muted/40 p-[3px] shadow-2xs ${className}`}
     >
       {options.map((opt) => {
         const isActive = currentTheme === opt.value;
@@ -198,18 +198,18 @@ export function ThemeSwitcher({
             aria-label={opt.label}
             title={opt.label}
             onClick={() => setTheme(opt.value)}
-            className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs transition-all duration-200 cursor-pointer focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:outline-hidden ${
+            className={`inline-flex h-[26px] w-7 items-center justify-center rounded-full transition-colors duration-200 cursor-pointer focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:outline-hidden ${
               isActive
-                ? "bg-card text-foreground shadow-xs font-semibold scale-[1.02]"
-                : "text-muted-foreground hover:text-foreground hover:bg-background/50"
+                ? "bg-card text-foreground shadow-xs ring-1 ring-border/80 dark:ring-white/10"
+                : "text-muted-foreground hover:text-foreground hover:bg-background/60 dark:hover:bg-white/[0.06]"
             }`}
           >
             <Icon
-              className={`w-3.5 h-3.5 shrink-0 transition-colors ${
+              className={`h-3.5 w-3.5 shrink-0 transition-colors ${
                 isActive ? opt.activeIconColor : "text-muted-foreground"
               }`}
             />
-            <span className="hidden sm:inline font-medium">{opt.label}</span>
+            <span className="sr-only">{opt.label}</span>
           </button>
         );
       })}
